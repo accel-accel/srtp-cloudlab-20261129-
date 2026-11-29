@@ -1,0 +1,7 @@
+{
+  "selected_image": "ghcr.io/google/ax/ax-task-runner@sha256:3a61e70d70cede25cec04c34b2902e2febac08bd78741207101d5c102f6e7a2c",
+  "release_default_image": "ghcr.io/google/ax/ax-task-runner@sha256:3a61e70d70cede25cec04c34b2902e2febac08bd78741207101d5c102f6e7a2c",
+  "override": false,
+  "runner_volume_image": "ghcr.io/google/ax/ax-runner-volume@sha256:ac849f8357ac5b412d2d35d9076ef94b00557399d95c52c62353954e2101be07",
+  "scope": "Runtime smoke only; an override does not repair access to the release default image."
+}

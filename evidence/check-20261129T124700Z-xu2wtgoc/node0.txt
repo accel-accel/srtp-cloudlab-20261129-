@@ -1,0 +1,17 @@
+PRETTY_NAME="Ubuntu 22.04.2 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.2 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+
+DEFAULT_SHELL /bin/bash
+uid=20133(sg552) gid=7826(uky-cloudnetsys-) groups=7826(uky-cloudnetsys-),0(root)
+node0.experiment1.uky-cloudnetsys-pg0.wisc.cloudlab.us
+Linux node0.experiment1.uky-cloudnetsys-pg0.wisc.cloudlab.us 5.15.0-203-generic #213-Ubuntu SMP Fri Oct 23 13:21:06 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

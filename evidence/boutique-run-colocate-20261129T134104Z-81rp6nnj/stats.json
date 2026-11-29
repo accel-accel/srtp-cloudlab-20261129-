@@ -1,0 +1,48 @@
+{
+  "current_response_time_percentiles": {
+    "response_time_percentile_0.5": 21,
+    "response_time_percentile_0.95": 23
+  },
+  "errors": [],
+  "fail_ratio": 0.0,
+  "state": "running",
+  "stats": [
+    {
+      "avg_content_length": 6855.033222591363,
+      "avg_response_time": 23.97719709469706,
+      "current_fail_per_sec": 0.0,
+      "current_rps": 4.6,
+      "max_response_time": 443.0,
+      "median_response_time": 21,
+      "method": "GET",
+      "min_response_time": 17.0,
+      "name": "ViewCart",
+      "num_failures": 0,
+      "num_requests": 602,
+      "response_time_percentile_0.95": 27,
+      "response_time_percentile_0.99": 94,
+      "total_fail_per_sec": 0.0,
+      "total_rps": 4.901688924750726
+    },
+    {
+      "avg_content_length": 6855.033222591363,
+      "avg_response_time": 23.97719709469706,
+      "current_fail_per_sec": 0.0,
+      "current_rps": 4.6,
+      "max_response_time": 443.0,
+      "median_response_time": 21,
+      "method": "",
+      "min_response_time": 17.0,
+      "name": "Aggregated",
+      "num_failures": 0,
+      "num_requests": 602,
+      "response_time_percentile_0.95": 27,
+      "response_time_percentile_0.99": 94,
+      "total_fail_per_sec": 0.0,
+      "total_rps": 4.901688924750726
+    }
+  ],
+  "total_fail_per_sec": 0.0,
+  "total_rps": 4.6,
+  "user_count": 5
+}

@@ -1,0 +1,2 @@
+placement,class,delay_ms,rep,N,fail,failure_rate,avg_ms,min_ms,p95_raw_ms,cross_rpc,run_dir
+colocate,CheckoutUser,10,1,542,0,0.0,167.8089595701333,131.9861209994997,262.436,8,/home/acce/microservice-colocation/cloudlab/results/boutique-run-colocate-20261129T134407Z-jl2sfojz

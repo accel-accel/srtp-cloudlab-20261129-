@@ -1,0 +1,4 @@
+task.ax.io/cloudlab-smoke-e4f745fb created
+task.ax.io/cloudlab-smoke-03dab507 created
+
+Error: resuming task: rpc error: code = Internal desc = resuming task on substrate: resuming actor: resuming actor default/cloudlab-smoke-e4f745fb: rpc error: code = Internal desc = internal server error: workflow failed at step CallAteletRestore: actor default/cloudlab-smoke-e4f745fb crashed: rpc error: code = Internal desc = while creating "guest" OCI bundle: in imageCache.EnsureImage("ghcr.io/google/ax/ax-task-runner@sha256:3a61e70d70cede25cec04c34b2902e2febac08bd78741207101d5c102f6e7a2c"): in remote.Image: GET https://ghcr.io/token?scope=repository%3Agoogle%2Fax%2Fax-task-runner%3Apull&service=ghcr.io: DENIED: requested access to the resource is denied

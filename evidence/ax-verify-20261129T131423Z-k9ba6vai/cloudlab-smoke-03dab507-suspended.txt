@@ -1,0 +1,18 @@
+task.ax.io/cloudlab-smoke-03dab507 suspended
+Name:         cloudlab-smoke-03dab507
+Atespace:     default
+UID:          5228b5f3-4790-4043-9c9e-eb1f1c2d3c47
+State:        Suspended
+Actor:        cloudlab-smoke-03dab507
+Actor UID:    eee8fa2e-09b5-438f-b6df-21de1fe49819
+Template:     default/ax-92d3da36afb24cbf
+Attempt:      1
+Session ID:   5228b5f3-4790-4043-9c9e-eb1f1c2d3c47
+Image:        ghcr.io/google/ax/ax-task-runner@sha256:3a61e70d70cede25cec04c34b2902e2febac08bd78741207101d5c102f6e7a2c
+Resources:    cpu=500m memory=512Mi
+Commands:     [sh -c echo cloudlab-agent-smoke; sleep 300]
+
+Conditions:
+  TYPE            STATUS  REASON         MESSAGE
+  WorkspaceReady  True    SetupComplete  Workspace requires no setup
+  Ready           False   Suspended      Actor is suspended

@@ -1,0 +1,1226 @@
+{
+  "node1": {
+    "interface": "enp94s0f0",
+    "peer_podcidr": "10.244.2.0/24",
+    "qdiscs": [
+      {
+        "kind": "mq",
+        "handle": "8001:",
+        "root": true,
+        "options": {}
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:28",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:27",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:26",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:25",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:24",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:23",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:22",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:21",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:20",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1f",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1e",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1d",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1c",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1b",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1a",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:19",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:18",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:17",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:16",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:15",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:14",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:13",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:12",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:11",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:10",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:f",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:e",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:d",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:c",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:b",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:a",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:9",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:8",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:7",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:6",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:5",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:4",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:3",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:2",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      }
+    ]
+  },
+  "node2": {
+    "interface": "enp94s0f0",
+    "peer_podcidr": "10.244.1.0/24",
+    "qdiscs": [
+      {
+        "kind": "mq",
+        "handle": "8001:",
+        "root": true,
+        "options": {}
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:28",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:27",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:26",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:25",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:24",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:23",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:22",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:21",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:20",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1f",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1e",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1d",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1c",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1b",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1a",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:19",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:18",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:17",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:16",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:15",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:14",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:13",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:12",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:11",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:10",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:f",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:e",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:d",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:c",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:b",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:a",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:9",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:8",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:7",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:6",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:5",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:4",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:3",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:2",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      },
+      {
+        "kind": "fq_codel",
+        "handle": "0:",
+        "parent": "8001:1",
+        "options": {
+          "limit": 10240,
+          "flows": 1024,
+          "quantum": 1514,
+          "target": 4999,
+          "interval": 99999,
+          "memory_limit": 33554432,
+          "ecn": true,
+          "drop_batch": 64
+        }
+      }
+    ]
+  }
+}

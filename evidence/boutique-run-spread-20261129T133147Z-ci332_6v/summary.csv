@@ -1,0 +1,2 @@
+placement,class,delay_ms,rep,N,fail,failure_rate,avg_ms,min_ms,p95_raw_ms,cross_rpc,run_dir
+spread,CheckoutUser,10,1,438,0,0.0,411.9374279317904,395.05107299919473,453.852,34,/home/acce/microservice-colocation/cloudlab/results/boutique-run-spread-20261129T133147Z-ci332_6v

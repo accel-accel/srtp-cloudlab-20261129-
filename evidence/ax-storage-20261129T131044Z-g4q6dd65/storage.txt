@@ -1,0 +1,4 @@
+NAME                          CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS      CLAIM                          STORAGECLASS   VOLUMEATTRIBUTESCLASS   REASON   AGE   VOLUMEMODE
+cloudlab-ax-postgres          10Gi       RWO            Retain           Available   ax-system/data-ax-postgres-0                  <unset>                          4s    Filesystem
+cloudlab-snapshots            8Gi        RWO            Retain           Available   ate-system/rustfs-data                        <unset>                          4s    Filesystem
+cloudlab-substrate-postgres   2Gi        RWO            Retain           Available   ate-system/data-postgres-0                    <unset>                          4s    Filesystem

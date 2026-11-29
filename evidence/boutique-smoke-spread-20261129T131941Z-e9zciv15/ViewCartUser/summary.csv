@@ -1,0 +1,2 @@
+placement,class,delay_ms,rep,N,fail,failure_rate,avg_ms,min_ms,p95_raw_ms,cross_rpc,run_dir
+spread,ViewCartUser,0,1,18,0,0.0,22.850753553939285,20.868678999249823,25.687,11,/home/acce/microservice-colocation/cloudlab/results/boutique-smoke-spread-20261129T131941Z-e9zciv15/ViewCartUser

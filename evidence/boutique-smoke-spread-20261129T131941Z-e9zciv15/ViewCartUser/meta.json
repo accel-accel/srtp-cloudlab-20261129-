@@ -1,0 +1,13 @@
+{
+  "environment": "cloudlab",
+  "placement": "spread",
+  "class": "ViewCartUser",
+  "delay_ms": 0,
+  "rep": 1,
+  "users": 1,
+  "warmup_s": 5,
+  "duration_s": 20,
+  "measure_start_unix": 1795958472.9832606,
+  "mean_wait_s": 1.0,
+  "purpose": "experiment"
+}

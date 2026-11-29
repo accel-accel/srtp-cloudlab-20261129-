@@ -1,0 +1,35 @@
+apiVersion: ax.io/v1alpha1
+kind: Task
+metadata:
+  atespace: default
+  name: cloudlab-smoke-ef066688
+spec:
+  commands:
+  - sh
+  - -c
+  - echo cloudlab-agent-smoke; sleep 300
+  debug: true
+  profile:
+    image: docker.io/library/busybox@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    resources:
+      limits:
+        cpu: 500m
+        memory: 512Mi
+---
+apiVersion: ax.io/v1alpha1
+kind: Task
+metadata:
+  atespace: default
+  name: cloudlab-smoke-4a961259
+spec:
+  commands:
+  - sh
+  - -c
+  - echo cloudlab-agent-smoke; sleep 300
+  debug: true
+  profile:
+    image: docker.io/library/busybox@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    resources:
+      limits:
+        cpu: 500m
+        memory: 512Mi

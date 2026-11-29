@@ -1,0 +1,13 @@
+{
+  "environment": "cloudlab",
+  "placement": "colocate",
+  "class": "CheckoutUser",
+  "delay_ms": 10,
+  "rep": 1,
+  "users": 5,
+  "warmup_s": 20,
+  "duration_s": 120,
+  "measure_start_unix": 1795959889.3213155,
+  "mean_wait_s": 1.0,
+  "purpose": "experiment"
+}

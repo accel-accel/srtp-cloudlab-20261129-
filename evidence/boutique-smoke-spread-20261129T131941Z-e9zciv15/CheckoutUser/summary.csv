@@ -1,0 +1,2 @@
+placement,class,delay_ms,rep,N,fail,failure_rate,avg_ms,min_ms,p95_raw_ms,cross_rpc,run_dir
+spread,CheckoutUser,0,1,16,0,0.0,80.77192905966513,67.21727499825647,127.24,34,/home/acce/microservice-colocation/cloudlab/results/boutique-smoke-spread-20261129T131941Z-e9zciv15/CheckoutUser

@@ -1,0 +1,68 @@
+{
+  "adservice": {
+    "node": "node2",
+    "ip": "10.244.2.2",
+    "source_node": "node1",
+    "avg_ms": 10.236
+  },
+  "cartservice": {
+    "node": "node2",
+    "ip": "10.244.2.7",
+    "source_node": "node1",
+    "avg_ms": 10.228
+  },
+  "checkoutservice": {
+    "node": "node1",
+    "ip": "10.244.1.4",
+    "source_node": "node1",
+    "avg_ms": 0.104
+  },
+  "currencyservice": {
+    "node": "node2",
+    "ip": "10.244.2.4",
+    "source_node": "node1",
+    "avg_ms": 10.235
+  },
+  "emailservice": {
+    "node": "node2",
+    "ip": "10.244.2.5",
+    "source_node": "node1",
+    "avg_ms": 10.238
+  },
+  "frontend": {
+    "node": "node1",
+    "ip": "10.244.1.5",
+    "source_node": "node1",
+    "avg_ms": 0.094
+  },
+  "paymentservice": {
+    "node": "node2",
+    "ip": "10.244.2.8",
+    "source_node": "node1",
+    "avg_ms": 10.251
+  },
+  "productcatalogservice": {
+    "node": "node2",
+    "ip": "10.244.2.6",
+    "source_node": "node1",
+    "avg_ms": 10.247
+  },
+  "recommendationservice": {
+    "node": "node1",
+    "ip": "10.244.1.6",
+    "source_node": "node1",
+    "avg_ms": 0.116
+  },
+  "redis-cart": {
+    "node": "node1",
+    "ip": "10.244.1.7",
+    "source_node": "node1",
+    "avg_ms": 0.118
+  },
+  "shippingservice": {
+    "node": "node2",
+    "ip": "10.244.2.3",
+    "source_node": "node1",
+    "avg_ms": 10.232
+  }
+}

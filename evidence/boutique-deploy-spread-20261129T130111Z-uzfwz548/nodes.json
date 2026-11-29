@@ -1,0 +1,584 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "flannel.alpha.coreos.com/backend-data": "null",
+          "flannel.alpha.coreos.com/backend-type": "host-gw",
+          "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+          "flannel.alpha.coreos.com/public-ip": "10.10.1.1",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-11-29T13:00:09Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "cloudlab-node": "node0",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "node0",
+          "kubernetes.io/os": "linux",
+          "node-role.kubernetes.io/control-plane": "",
+          "node.kubernetes.io/exclude-from-external-load-balancers": ""
+        },
+        "name": "node0",
+        "resourceVersion": "640",
+        "uid": "1d105993-26d1-45cb-a46b-1c6d17b78215"
+      },
+      "spec": {
+        "podCIDR": "10.244.0.0/24",
+        "podCIDRs": [
+          "10.244.0.0/24"
+        ],
+        "taints": [
+          {
+            "effect": "NoSchedule",
+            "key": "node-role.kubernetes.io/control-plane"
+          }
+        ]
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "10.10.1.1",
+            "type": "InternalIP"
+          },
+          {
+            "address": "node0",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "40",
+          "ephemeral-storage": "60345081347",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196567652Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "40",
+          "ephemeral-storage": "67050090496",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196670052Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:40Z",
+            "lastTransitionTime": "2026-11-29T13:00:40Z",
+            "message": "Flannel is running on this node",
+            "reason": "FlannelIsUp",
+            "status": "False",
+            "type": "NetworkUnavailable"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:43Z",
+            "lastTransitionTime": "2026-11-29T13:00:07Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:43Z",
+            "lastTransitionTime": "2026-11-29T13:00:07Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:43Z",
+            "lastTransitionTime": "2026-11-29T13:00:07Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:43Z",
+            "lastTransitionTime": "2026-11-29T13:00:38Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "declaredFeatures": [
+          "ExtendWebSocketsToKubelet",
+          "InPlacePodLevelResourcesVerticalScaling",
+          "InPlacePodVerticalScalingInitContainers",
+          "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+          "supplementalGroupsPolicy": true
+        },
+        "images": [
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel@sha256:f26b2403273cbbce2bdc262c62e7a6e74c0031b139df247fa0fd5801cb9f639d",
+              "ghcr.io/flannel-io/flannel:v0.28.10"
+            ],
+            "sizeBytes": 35560281
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-apiserver@sha256:e190f914a6cc21cab9268485d1ae7282fdeab1315ac64b668aa42d732fd1061d",
+              "registry.k8s.io/kube-apiserver:v1.37.1"
+            ],
+            "sizeBytes": 31183342
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy@sha256:b9ae667ed9c160c9d5b66f55e8afec97fc5483a12db0ada5286541b0385cb9f4",
+              "registry.k8s.io/kube-proxy:v1.37.1"
+            ],
+            "sizeBytes": 30218046
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-controller-manager@sha256:d470c1b85aebb466e971c06239cc6a31a4ac337a78600cef80375a79a1be1641",
+              "registry.k8s.io/kube-controller-manager:v1.37.1"
+            ],
+            "sizeBytes": 27302895
+          },
+          {
+            "names": [
+              "registry.k8s.io/coredns/coredns@sha256:900f9c109f7a33545d3c811516e8376df9019147b750f5ce3e254468769176ea",
+              "registry.k8s.io/coredns/coredns:v1.14.6"
+            ],
+            "sizeBytes": 23758055
+          },
+          {
+            "names": [
+              "registry.k8s.io/etcd@sha256:6ecefbe2510c4a30573a62a4d6dd175acf881ca67003fcd91849a16df7a724d5",
+              "registry.k8s.io/etcd:3.7.0-0"
+            ],
+            "sizeBytes": 22342384
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-scheduler@sha256:b6e2474a6c20309f0df1e7337364281fda95c6a0722259ba7f032a1e177d3f29",
+              "registry.k8s.io/kube-scheduler:v1.37.1"
+            ],
+            "sizeBytes": 20856625
+          },
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel-cni-plugin@sha256:9fccdf677e6e26e76a4aa60da2113bab9852e8317287ba51b2c29778d2351345",
+              "ghcr.io/flannel-io/flannel-cni-plugin:v1.9.1-flannel3"
+            ],
+            "sizeBytes": 5171931
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:f548e0e8e3dc1896ca956272154dde3314e8cc4fde0a57577ee9fa1c63f5baf4",
+              "registry.k8s.io/pause:3.10.2"
+            ],
+            "sizeBytes": 320805
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:278fb9dbcca9518083ad1e11276933a2e96f23de604a3a08cc3c80002767d24c",
+              "registry.k8s.io/pause:3.10.1"
+            ],
+            "sizeBytes": 320448
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "16c41d32-7f96-4092-b317-727f6db55e9f",
+          "containerRuntimeVersion": "containerd://2.2.6",
+          "kernelVersion": "5.15.0-203-generic",
+          "kubeProxyVersion": "",
+          "kubeletVersion": "v1.37.1",
+          "machineID": "2df3d7d4455745578e324216ed849e64",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 22.04.2 LTS",
+          "runningInUserNamespace": false,
+          "systemUUID": "d572ce5f-8618-f64c-99ff-4949a86ab56c"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "flannel.alpha.coreos.com/backend-data": "null",
+          "flannel.alpha.coreos.com/backend-type": "host-gw",
+          "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+          "flannel.alpha.coreos.com/public-ip": "10.10.1.2",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-11-29T13:00:20Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "cloudlab-node": "node1",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "node1",
+          "kubernetes.io/os": "linux"
+        },
+        "name": "node1",
+        "resourceVersion": "654",
+        "uid": "93cdfe4a-7a65-4b7e-9bed-ab838d97e4ad"
+      },
+      "spec": {
+        "podCIDR": "10.244.1.0/24",
+        "podCIDRs": [
+          "10.244.1.0/24"
+        ]
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "10.10.1.2",
+            "type": "InternalIP"
+          },
+          {
+            "address": "node1",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "40",
+          "ephemeral-storage": "60345081347",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196567684Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "40",
+          "ephemeral-storage": "67050090496",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196670084Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:40Z",
+            "lastTransitionTime": "2026-11-29T13:00:40Z",
+            "message": "Flannel is running on this node",
+            "reason": "FlannelIsUp",
+            "status": "False",
+            "type": "NetworkUnavailable"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:51Z",
+            "lastTransitionTime": "2026-11-29T13:00:20Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:51Z",
+            "lastTransitionTime": "2026-11-29T13:00:20Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:51Z",
+            "lastTransitionTime": "2026-11-29T13:00:20Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:51Z",
+            "lastTransitionTime": "2026-11-29T13:00:38Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "declaredFeatures": [
+          "ExtendWebSocketsToKubelet",
+          "InPlacePodLevelResourcesVerticalScaling",
+          "InPlacePodVerticalScalingInitContainers",
+          "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+          "supplementalGroupsPolicy": true
+        },
+        "images": [
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel@sha256:f26b2403273cbbce2bdc262c62e7a6e74c0031b139df247fa0fd5801cb9f639d",
+              "ghcr.io/flannel-io/flannel:v0.28.10"
+            ],
+            "sizeBytes": 35560281
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy@sha256:b9ae667ed9c160c9d5b66f55e8afec97fc5483a12db0ada5286541b0385cb9f4",
+              "registry.k8s.io/kube-proxy:v1.37.1"
+            ],
+            "sizeBytes": 30218046
+          },
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel-cni-plugin@sha256:9fccdf677e6e26e76a4aa60da2113bab9852e8317287ba51b2c29778d2351345",
+              "ghcr.io/flannel-io/flannel-cni-plugin:v1.9.1-flannel3"
+            ],
+            "sizeBytes": 5171931
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:278fb9dbcca9518083ad1e11276933a2e96f23de604a3a08cc3c80002767d24c",
+              "registry.k8s.io/pause:3.10.1"
+            ],
+            "sizeBytes": 320448
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "7c5e7d62-6bb9-406d-8765-39de4a693dc9",
+          "containerRuntimeVersion": "containerd://2.2.6",
+          "kernelVersion": "5.15.0-203-generic",
+          "kubeProxyVersion": "",
+          "kubeletVersion": "v1.37.1",
+          "machineID": "a6c6686d05ee4627aad61f90de56bf79",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 22.04.2 LTS",
+          "runningInUserNamespace": false,
+          "systemUUID": "53d9fd3d-dcbd-2b41-9ea8-3c310f698150"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Node",
+      "metadata": {
+        "annotations": {
+          "flannel.alpha.coreos.com/backend-data": "null",
+          "flannel.alpha.coreos.com/backend-type": "host-gw",
+          "flannel.alpha.coreos.com/kube-subnet-manager": "true",
+          "flannel.alpha.coreos.com/public-ip": "10.10.1.3",
+          "node.alpha.kubernetes.io/ttl": "0",
+          "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+        },
+        "creationTimestamp": "2026-11-29T13:00:25Z",
+        "labels": {
+          "beta.kubernetes.io/arch": "amd64",
+          "beta.kubernetes.io/os": "linux",
+          "cloudlab-node": "node2",
+          "kubernetes.io/arch": "amd64",
+          "kubernetes.io/hostname": "node2",
+          "kubernetes.io/os": "linux"
+        },
+        "name": "node2",
+        "resourceVersion": "667",
+        "uid": "7df715df-87a9-4139-bd33-9fdd9483bd02"
+      },
+      "spec": {
+        "podCIDR": "10.244.2.0/24",
+        "podCIDRs": [
+          "10.244.2.0/24"
+        ]
+      },
+      "status": {
+        "addresses": [
+          {
+            "address": "10.10.1.3",
+            "type": "InternalIP"
+          },
+          {
+            "address": "node2",
+            "type": "Hostname"
+          }
+        ],
+        "allocatable": {
+          "cpu": "40",
+          "ephemeral-storage": "60345081347",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196567664Ki",
+          "pods": "110"
+        },
+        "capacity": {
+          "cpu": "40",
+          "ephemeral-storage": "67050090496",
+          "hugepages-1Gi": "0",
+          "hugepages-2Mi": "0",
+          "memory": "196670064Ki",
+          "pods": "110"
+        },
+        "conditions": [
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:40Z",
+            "lastTransitionTime": "2026-11-29T13:00:40Z",
+            "message": "Flannel is running on this node",
+            "reason": "FlannelIsUp",
+            "status": "False",
+            "type": "NetworkUnavailable"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:55Z",
+            "lastTransitionTime": "2026-11-29T13:00:25Z",
+            "message": "kubelet has sufficient memory available",
+            "reason": "KubeletHasSufficientMemory",
+            "status": "False",
+            "type": "MemoryPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:55Z",
+            "lastTransitionTime": "2026-11-29T13:00:25Z",
+            "message": "kubelet has no disk pressure",
+            "reason": "KubeletHasNoDiskPressure",
+            "status": "False",
+            "type": "DiskPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:55Z",
+            "lastTransitionTime": "2026-11-29T13:00:25Z",
+            "message": "kubelet has sufficient PID available",
+            "reason": "KubeletHasSufficientPID",
+            "status": "False",
+            "type": "PIDPressure"
+          },
+          {
+            "lastHeartbeatTime": "2026-11-29T13:00:55Z",
+            "lastTransitionTime": "2026-11-29T13:00:38Z",
+            "message": "kubelet is posting ready status",
+            "reason": "KubeletReady",
+            "status": "True",
+            "type": "Ready"
+          }
+        ],
+        "daemonEndpoints": {
+          "kubeletEndpoint": {
+            "Port": 10250
+          }
+        },
+        "declaredFeatures": [
+          "ExtendWebSocketsToKubelet",
+          "InPlacePodLevelResourcesVerticalScaling",
+          "InPlacePodVerticalScalingInitContainers",
+          "RestartAllContainersOnContainerExits"
+        ],
+        "features": {
+          "supplementalGroupsPolicy": true
+        },
+        "images": [
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel@sha256:f26b2403273cbbce2bdc262c62e7a6e74c0031b139df247fa0fd5801cb9f639d",
+              "ghcr.io/flannel-io/flannel:v0.28.10"
+            ],
+            "sizeBytes": 35560281
+          },
+          {
+            "names": [
+              "registry.k8s.io/kube-proxy@sha256:b9ae667ed9c160c9d5b66f55e8afec97fc5483a12db0ada5286541b0385cb9f4",
+              "registry.k8s.io/kube-proxy:v1.37.1"
+            ],
+            "sizeBytes": 30218046
+          },
+          {
+            "names": [
+              "ghcr.io/flannel-io/flannel-cni-plugin@sha256:9fccdf677e6e26e76a4aa60da2113bab9852e8317287ba51b2c29778d2351345",
+              "ghcr.io/flannel-io/flannel-cni-plugin:v1.9.1-flannel3"
+            ],
+            "sizeBytes": 5171931
+          },
+          {
+            "names": [
+              "registry.k8s.io/pause@sha256:278fb9dbcca9518083ad1e11276933a2e96f23de604a3a08cc3c80002767d24c",
+              "registry.k8s.io/pause:3.10.1"
+            ],
+            "sizeBytes": 320448
+          }
+        ],
+        "nodeInfo": {
+          "architecture": "amd64",
+          "bootID": "6581c804-d6f3-45a2-8677-95e24d96d3f9",
+          "containerRuntimeVersion": "containerd://2.2.6",
+          "kernelVersion": "5.15.0-203-generic",
+          "kubeProxyVersion": "",
+          "kubeletVersion": "v1.37.1",
+          "machineID": "62729a8827dd4d758c9624e0efeec9d5",
+          "operatingSystem": "linux",
+          "osImage": "Ubuntu 22.04.2 LTS",
+          "runningInUserNamespace": false,
+          "systemUUID": "9c3111fb-8efe-6f4d-8a8b-13dd680f5114"
+        },
+        "runtimeHandlers": [
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": ""
+          },
+          {
+            "features": {
+              "recursiveReadOnlyMounts": true,
+              "userNamespaces": true
+            },
+            "name": "runc"
+          }
+        ]
+      }
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

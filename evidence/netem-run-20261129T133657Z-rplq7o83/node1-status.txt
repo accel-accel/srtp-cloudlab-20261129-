@@ -1,0 +1,10 @@
+qdisc prio 7e10: root refcnt 65 bands 4 priomap 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+ Sent 10740 bytes 41 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc netem 7e40: parent 7e10:4 limit 1000 delay 5ms
+ Sent 10243 bytes 34 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+filter parent 7e10: protocol ip pref 1 u32 chain 0 
+filter parent 7e10: protocol ip pref 1 u32 chain 0 fh 800: ht divisor 1 
+filter parent 7e10: protocol ip pref 1 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 flowid 7e10:4 not_in_hw 
+  match 0af40200/ffffff00 at 16

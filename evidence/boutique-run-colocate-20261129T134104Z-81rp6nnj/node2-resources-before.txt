@@ -1,0 +1,12 @@
+Sun Nov 29 01:41:19 PM UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:           187Gi       1.9Gi       180Gi       8.0Mi       5.2Gi       184Gi
+Swap:             0B          0B          0B
+0.25 0.36 0.27 1/1209 24657
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  0      0 189156960 122556 5361472    0    0     0     4    9   11  0  0 100  0  0
+ 0  0      0 189156208 122556 5361476    0    0     0     0 2349 4302  0  0 100  0  0
+ 0  0      0 189156208 122564 5361476    0    0     0    92 2351 4394  0  0 100  0  0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        63G  7.4G   52G  13% /

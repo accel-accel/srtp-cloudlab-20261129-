@@ -1,0 +1,48 @@
+{
+  "current_response_time_percentiles": {
+    "response_time_percentile_0.5": 24,
+    "response_time_percentile_0.95": 91
+  },
+  "errors": [],
+  "fail_ratio": 0.0,
+  "state": "running",
+  "stats": [
+    {
+      "avg_content_length": 7939.413114754098,
+      "avg_response_time": 34.39969210327244,
+      "current_fail_per_sec": 0.0,
+      "current_rps": 3.5,
+      "max_response_time": 593.0,
+      "median_response_time": 26,
+      "method": "GET",
+      "min_response_time": 22.0,
+      "name": "BrowseProduct",
+      "num_failures": 0,
+      "num_requests": 610,
+      "response_time_percentile_0.95": 86,
+      "response_time_percentile_0.99": 130.0,
+      "total_fail_per_sec": 0.0,
+      "total_rps": 4.971071816699486
+    },
+    {
+      "avg_content_length": 7939.413114754098,
+      "avg_response_time": 34.39969210327244,
+      "current_fail_per_sec": 0.0,
+      "current_rps": 3.5,
+      "max_response_time": 593.0,
+      "median_response_time": 26,
+      "method": "",
+      "min_response_time": 22.0,
+      "name": "Aggregated",
+      "num_failures": 0,
+      "num_requests": 610,
+      "response_time_percentile_0.95": 86,
+      "response_time_percentile_0.99": 130.0,
+      "total_fail_per_sec": 0.0,
+      "total_rps": 4.971071816699486
+    }
+  ],
+  "total_fail_per_sec": 0.0,
+  "total_rps": 3.5,
+  "user_count": 5
+}

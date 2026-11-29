@@ -1,0 +1,4 @@
+task.ax.io/cloudlab-smoke-ef066688 created
+task.ax.io/cloudlab-smoke-4a961259 created
+
+Error: resuming task: rpc error: code = Internal desc = resuming task on substrate: resuming actor: resuming actor default/cloudlab-smoke-ef066688: rpc error: code = Internal desc = internal server error: workflow failed at step CallAteletRestore: actor default/cloudlab-smoke-ef066688 crashed: rpc error: code = Internal desc = while calling worker RunWorkload: rpc error: code = Internal desc = while composing "guest" rootfs: while mounting overlay rootfs at "/var/lib/ate/actors/a442b01e-1a44-44d7-ab14-12c8f57d2ebb/bundles/guest/rootfs": while creating overlay superblock: invalid argument
