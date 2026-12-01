@@ -1,0 +1,26 @@
+=== sql (task7-sql-7bb487) ===
+2026-12-01,north,widget,120,3.5
+2026-12-01,north,gadget,80,5.25
+2026-12-01,south,widget,200,3.5
+2026-12-01,south,gizmo,60,9.0
+2026-12-02,east,gizmo,40,9.0
+2026-12-02,north,widget,150,3.5
+2026-12-02,south,gadget,90,5.25
+=== analysis (task7-analysis-f55a4a) ===
+{"total_revenue": 3437.5, "by_region": {"east": 360.0, "north": 1365.0, "south": 1712.5}, "by_product": {"gadget": 892.5, "gizmo": 900.0, "widget": 1645.0}}
+=== report (task7-report-ae73aa) ===
+# Sales report
+
+Total revenue: 3437.50
+
+| region | revenue |
+|---|---|
+| east | 360.00 |
+| north | 1365.00 |
+| south | 1712.50 |
+
+| product | revenue |
+|---|---|
+| gadget | 892.50 |
+| gizmo | 900.00 |
+| widget | 1645.00 |

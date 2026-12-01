@@ -1,0 +1,50 @@
+task.ax.io/cloudlab-smoke-d8fc68bf created
+task.ax.io/cloudlab-smoke-43887212 created
+task.ax.io/cloudlab-smoke-d8fc68bf resumed
+task.ax.io/cloudlab-smoke-43887212 resumed
+Name:         cloudlab-smoke-d8fc68bf
+Atespace:     default
+UID:          4706bb7e-b473-4c8c-8e85-1f521b289ad5
+State:        Working
+Actor:        cloudlab-smoke-d8fc68bf
+Actor UID:    4d2d1530-94fd-4dcc-92b3-447824c0f11e
+Template:     default/ax-01a16d4c5f61442a
+Attempt:      1
+Session ID:   4706bb7e-b473-4c8c-8e85-1f521b289ad5
+Image:        docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+Resources:    cpu=500m memory=512Mi
+Commands:     [sh -c echo cloudlab-agent-smoke; sleep 300]
+
+Conditions:
+  TYPE            STATUS  REASON         MESSAGE
+  WorkspaceReady  True    SetupComplete  Workspace requires no setup
+  Ready           True    TaskRunning    Task is running and its workspace is ready
+runtime-ok
+Linux actor 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux
+total 0
+drwxrwxrwx 3 1000 1000  60 Dec  1 13:52 .
+drwxr-xr-x 1 root root 120 Dec  1 13:52 ..
+drwxr-xr-x 2 1000 1000  60 Dec  1 13:52 .ax
+Name:         cloudlab-smoke-43887212
+Atespace:     default
+UID:          efbd0f1b-805a-4bb0-bf58-10c40d355dcb
+State:        Working
+Actor:        cloudlab-smoke-43887212
+Actor UID:    0782c5f3-4409-44ab-a299-2b173d207fc3
+Template:     default/ax-01a16d4c5f61442a
+Attempt:      1
+Session ID:   efbd0f1b-805a-4bb0-bf58-10c40d355dcb
+Image:        docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+Resources:    cpu=500m memory=512Mi
+Commands:     [sh -c echo cloudlab-agent-smoke; sleep 300]
+
+Conditions:
+  TYPE            STATUS  REASON         MESSAGE
+  WorkspaceReady  True    SetupComplete  Workspace requires no setup
+  Ready           True    TaskRunning    Task is running and its workspace is ready
+runtime-ok
+Linux actor 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux
+total 0
+drwxrwxrwx 3 1000 1000  60 Dec  1 13:52 .
+drwxr-xr-x 1 root root 120 Dec  1 13:52 ..
+drwxr-xr-x 2 1000 1000  60 Dec  1 13:52 .ax
