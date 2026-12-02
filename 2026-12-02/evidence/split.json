@@ -1,0 +1,47 @@
+[
+  {
+    "layout": "split",
+    "rep": 0,
+    "nodes": {
+      "a": "node1",
+      "b": "node1",
+      "c": "node2"
+    },
+    "rounds": 200,
+    "llm_ms": 25,
+    "payload_kb": 32,
+    "elapsed_ms": 12260.8,
+    "hops": 400,
+    "role": "a"
+  },
+  {
+    "layout": "split",
+    "rep": 1,
+    "nodes": {
+      "a": "node1",
+      "b": "node1",
+      "c": "node2"
+    },
+    "rounds": 200,
+    "llm_ms": 25,
+    "payload_kb": 32,
+    "elapsed_ms": 12260.1,
+    "hops": 400,
+    "role": "a"
+  },
+  {
+    "layout": "split",
+    "rep": 2,
+    "nodes": {
+      "a": "node1",
+      "b": "node1",
+      "c": "node2"
+    },
+    "rounds": 200,
+    "llm_ms": 25,
+    "payload_kb": 32,
+    "elapsed_ms": 12296.6,
+    "hops": 400,
+    "role": "a"
+  }
+]
