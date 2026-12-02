@@ -1,0 +1,15 @@
+{
+  "layout": "local",
+  "rounds": 50,
+  "wall_ms": 8530.2,
+  "nodes": [
+    "Running",
+    "Running"
+  ],
+  "a_out": [
+    "RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 7043.4}"
+  ],
+  "b_out": [
+    "RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"
+  ]
+}

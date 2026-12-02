@@ -74,3 +74,5 @@ ssh node0 'sudo -n python3 /tmp/run_pods.py --layout split --reps 3 --rounds 200
 ```
 
 原始结果：`cloudlab/results/coloc-20261202/{same,split}.json`。
+
+- [2026-12-02/ax/](2026-12-02/ax/) Agent Executor 内 agent co-location 测量：平台约束（沙箱无互通/仅 Gateway 出网）、relay 架构、50 轮两布局数据与信噪比分析。

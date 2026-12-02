@@ -1,0 +1,19 @@
+=== rep 1 local 06:56:28 ===
+{"layout": "local", "rounds": 50, "wall_ms": 8337.2, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6698.4}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "local", "rounds": 50, "wall_ms": 8337.2, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6698.4}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== rep 1 split 06:57:23 ===
+{"layout": "split", "rounds": 50, "wall_ms": 8569.7, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6965.1}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "split", "rounds": 50, "wall_ms": 8569.7, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6965.1}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== rep 2 local 06:58:21 ===
+{"layout": "local", "rounds": 50, "wall_ms": 8744.1, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 7240.6}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "local", "rounds": 50, "wall_ms": 8744.1, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 7240.6}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== rep 2 split 06:59:19 ===
+{"layout": "split", "rounds": 50, "wall_ms": 8298.3, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6749.8}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "split", "rounds": 50, "wall_ms": 8298.3, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6749.8}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== rep 3 local 07:00:16 ===
+{"layout": "local", "rounds": 50, "wall_ms": 8530.2, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 7043.4}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "local", "rounds": 50, "wall_ms": 8530.2, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 7043.4}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== rep 3 split 07:01:14 ===
+{"layout": "split", "rounds": 50, "wall_ms": 8274.8, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6538.0}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+{"layout": "split", "rounds": 50, "wall_ms": 8274.8, "nodes": ["Running", "Running"], "a_out": ["RESULT {\"role\": \"analysis\", \"name\": \"a\", \"node\": \"actor\", \"rounds\": 50, \"elapsed_ms\": 6538.0}"], "b_out": ["RESULT {\"role\": \"report\", \"name\": \"b\", \"node\": \"actor\", \"rounds\": 50}"]}
+=== done 07:02:22 ===
