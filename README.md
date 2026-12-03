@@ -126,7 +126,7 @@ python3 netem.py run --delay 10 -- bash run-all-classes.sh
 | 日期 | 主题 | 关键数字 |
 |---|---|---|
 | 2026-11-29 | boutique co-location（微服务） | 10ms 附加延迟下 colocate 比 spread 低 59–82% |
-| 2026-12-01 | AX 在 Ubuntu 24.04 上跑通、三角色流水线 | 两个 task ，分落 node1/node2 |
+| 2026-12-01 | AX 在 Ubuntu 24.04 上跑通、三角色流水线 | 两个 task 均 runtime-ok，分落 node1/node2 |
 | 2026-12-02 | agent co-location 阶梯 | 0/1/5/10ms → −2.8/−5.9/+4.7/**+7.3%** |
 | 2026-12-03 | 落点断言 + 随机化重复 | **+4.2%（p=0.0017，n=6/9）**；真模型下方向反转 |
 
