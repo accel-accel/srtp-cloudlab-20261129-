@@ -121,8 +121,24 @@ python3 experiment.py deploy --placement spread && python3 experiment.py verify 
 python3 netem.py run --delay 10 -- bash run-all-classes.sh
 ```
 
+## 结果索引
+
+| 日期 | 主题 | 关键数字 |
+|---|---|---|
+| 2026-11-29 | boutique co-location（微服务） | 10ms 附加延迟下 colocate 比 spread 低 59–82% |
+| 2026-12-01 | AX 在 Ubuntu 24.04 上跑通、三角色流水线 | 两个 task ，分落 node1/node2 |
+| 2026-12-02 | agent co-location 阶梯 | 0/1/5/10ms → −2.8/−5.9/+4.7/**+7.3%** |
+| 2026-12-03 | 落点断言 + 随机化重复 | **+4.2%（p=0.0017，n=6/9）**；真模型下方向反转 |
+
+## 当前状态
+
+- 任务 4（多节点 K8s）、任务 6（多节点 Agent Executor）在本仓库脚本下可 12 分钟重建；
+- 任务 7（数据分析多智能体）已用 prompt 驱动的三角色流水线实现，真模型与 mock 均可运行；
+- 任务 8（agent co-location）已有统计显著的测量结果，但落点靠 worker 池间接控制，
+  AX v0.4.0-rc.1 不暴露 nodeSelector。
+
 ## 未完成
 
-- colocate 侧只跑了 1 轮，BrowseProduct 的偏差需要重复实验确认；
-- Agent Executor 的运行验证被 gVisor overlay 问题阻塞，Task 7（数据分析多智能体）与
-  Task 8（agent co-location）尚未开始。
+- 落点没有硬亲和证据，只能证明"两个 agent 落在不同物理机"；
+- 应用层开销（HTTP + atenet 代理）远大于网络跳变，收益占比被压到 4%；
+- 未在更重的 agent 工作负载下验证收益是否随通信频率上升。
